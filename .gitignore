@@ -1,0 +1,52 @@
+# Large text files
+project_code.txt
+repomix-output_*.txt
+*.log
+*.tmp
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Angular
+dist/
+tmp/
+out-tsc/
+*.angular*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+EOF# Создайте файл .gitignore с правилами
+cat > .gitignore << EOF
+# Large text files
+project_code.txt
+repomix-output_*.txt
+*.log
+*.tmp
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Angular
+dist/
+tmp/
+out-tsc/
+*.angular*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
