@@ -40,28 +40,51 @@ ng serve
 ## Структура проекта
 
 file_system_UI_ANGULAR/
+
 ├── src/
+
 │   ├── app/
+
 │   │   ├── components/
+
 │   │   │   └── file-manager/
+
 │   │   │       ├── file-manager.component.ts      # Главный компонент
+
 │   │   │       ├── toolbar/                        # Панель инструментов
+
 │   │   │       ├── file-grid/                      # Режим карточек
+
 │   │   │       ├── file-table/                      # Режим таблицы
+
 │   │   │       ├── preview-panel/                   # Панель предпросмотра
+
 │   │   │       ├── drag-drop-layer/                  # Слой для drag-and-drop
+
 │   │   │       ├── stats-footer/                     # Панель статистики
+
 │   │   │       └── toast/                            # Уведомления
+
 │   │   ├── services/                              # Сервисы для работы с данными
+
 │   │   ├── models/                                 # Модели данных
+
 │   │   ├── utils/                                   # Пайпы и утилиты
+
 │   │   ├── app.component.ts                         # Корневой компонент
+
 │   │   └── app.config.ts                             # Конфигурация приложения
+
 │   ├── index.html                                   # Основной HTML файл
+
 │   └── styles.css                                    # Глобальные стили Tailwind
+
 ├── angular.json                                      # Конфигурация Angular CLI
+
 ├── package.json                                      # Зависимости и скрипты
+
 ├── tailwind.config.js                                # Конфигурация Tailwind CSS
+
 └── README.md                                         # Документация
 
 
